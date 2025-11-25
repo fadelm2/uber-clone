@@ -1,14 +1,14 @@
-import { View, Text, StatusBar } from "react-native";
-import {SafeAreaView } from "react-native-safe-area-context";
+import {View, Text, StatusBar} from "react-native";
+import {SafeAreaView} from "react-native-safe-area-context";
 
 export default function HomeScreen() {
 
     return (
         <SafeAreaView className="flex-1 items-center justify-center bg-white">
-          <Text className="text-3xl font-bold text-blue-600">
-            Hello Bang fadel ,bikin uber clone 👋
-              <StatusBar style="auto"/>
-          </Text>
+            <Text className="text-3xl font-bold text-blue-600">
+                Hello Bang fadel ,bikin uber clone 👋
+                <StatusBar style="auto"/>
+            </Text>
         </SafeAreaView>
     );
 }
